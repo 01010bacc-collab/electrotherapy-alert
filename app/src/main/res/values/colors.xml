@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#0F172A</color>
+    <color name="surface_dark">#1E293B</color>
+    <color name="alert_red">#DC2626</color>
+    <color name="alert_red_dark">#991B1B</color>
+    <color name="status_green">#16A34A</color>
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_muted">#CBD5E1</color>
+</resources>

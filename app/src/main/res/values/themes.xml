@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ElectrotherapyAlert" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:statusBarColor">@color/bg_dark</item>
+        <item name="android:navigationBarColor">@color/bg_dark</item>
+    </style>
+
+    <style name="Theme.ElectrotherapyAlert.Emergency" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:statusBarColor">@color/alert_red_dark</item>
+        <item name="android:navigationBarColor">@color/alert_red_dark</item>
+        <item name="android:windowShowWallpaper">false</item>
+    </style>
+</resources>
